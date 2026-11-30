@@ -3,7 +3,7 @@ title: 負荷確認サンプル 20
 generated:
   at: "2026-12-01T00:00:00Z"
   by: "process:load-test"
-x-canabo-id: "01M9LOADTEST9D5H6RXT6NEG9X"
+x-canabo-id: "01M96PTMZEQN40NG35E1FR81BR"
 x-canabo-kind: knowledge
 ---
 
