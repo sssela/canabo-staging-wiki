@@ -12,4 +12,5 @@ x-canabo-bundle-id: canabo-staging-fixture
 
 # canabo ステージング検証用 Bundle
 
-- [Knowledge](./knowledge/index.md) (1 件)
+- [Knowledge](./knowledge/index.md) (3 件)
+- [Facts](./facts/index.md) (1 件)
