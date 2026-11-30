@@ -1,10 +1,9 @@
----
 type: Concept
 title: 負荷確認サンプル 10
 generated:
   at: "2026-12-01T00:00:00Z"
   by: "process:load-test"
-x-canabo-id: "01M95ZZ6ZRCPZGPRDBPCMJWS5C"
+x-canabo-id: "01M9LOADTEST5TXDPJEJ110HX5"
 x-canabo-kind: knowledge
 ---
 
