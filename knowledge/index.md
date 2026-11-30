@@ -10,4 +10,4 @@ x-canabo-bundle-id: canabo-staging-fixture
 
 # Knowledge
 
-- [整理](./organization/index.md) (30 件)
+- [整理](./organization/index.md) (10 件)
